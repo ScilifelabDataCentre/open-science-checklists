@@ -122,7 +122,7 @@ This checklist provides essential steps for sharing and citing research code. It
 
   #### What to do
 
-  Add a citation to your references section using this template (inspired by AGU's Software Citation Examples): _< Author(s)/contributor(s) or project name(s) >. (< Date published >). < Descriptive title / name of software >. < Software release/version > < Bracketed description type (e.g., [Software], [Collection], [ComputationalNotebook]) >. < Repository name / Publication venue >. < DOI >._
+  Add a citation to your references section using this template (inspired by [AGU's Software Citation Examples](https://www.agu.org/publications/authors/journals/data-software-for-authors#needed)): _< Author(s)/contributor(s) or project name(s) >. (< Date published >). < Descriptive title / name of software >. < Software release/version > < Bracketed description type (e.g., [Software], [Collection], [ComputationalNotebook]) >. < Repository name / Publication venue >. < DOI >._
 
   </details>
 
@@ -262,7 +262,7 @@ This checklist provides essential steps for sharing and citing research code. It
 
   #### What to do
 
-  Add a short statement to your paper using this template (inspired by AGU's Software Citation Examples): _< Version number > of the < software name > used for < brief context, description of what the software was used for > is preserved at < DOI, persistent identifier link >, available via < licence type, access conditions > and developed openly at < software development platform link >. [< Link to formal citation in References section >]_
+  Add a short statement to your paper using this template (inspired by [AGU's Software Citation Examples](https://www.agu.org/publications/authors/journals/data-software-for-authors#needed)): _< Version number > of the < software name > used for < brief context, description of what the software was used for > is preserved at < DOI, persistent identifier link >, available via < licence type, access conditions > and developed openly at < software development platform link >. [< Link to formal citation in References section >]_
 
   </details>
 
