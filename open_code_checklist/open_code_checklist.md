@@ -84,7 +84,7 @@ This checklist provides essential steps for sharing and citing research code. It
 
   #### What to do
 
-  Add a `LICENSE` file to your repository. On GitHub, you can do this by selecting **"Add file → Choose a license template"**. SciLifeLab's standard is the MIT Licence. If your repository includes other materials like text or figures, add a separate licence for those, for example *CC BY 4.0* (copy the legal text from [CC BY 4.0 legal text](https://creativecommons.org/licenses/by/4.0/legalcode.txt) since GitHub does not offer 4.0). Name your code licence `LICENCE-CODE` and your content licence `LICENCE-CONTENT`, and list both clearly in your `README`.
+  Add a `LICENSE` file to your repository, e.g., using [Choose a Licence](https://choosealicense.com/licenses/apache-2.0/). On GitHub, you can do this by selecting **"Add file → Choose a license template"**. SciLifeLab's standard is the MIT Licence. If your repository includes other materials like text or figures, add a separate licence for those, for example *CC BY 4.0* (copy the legal text from [CC BY 4.0 legal text](https://creativecommons.org/licenses/by/4.0/legalcode.txt) since GitHub does not offer 4.0). Name your code licence `LICENCE-CODE` and your content licence `LICENCE-CONTENT`, and list both clearly in your `README`.
 
   </details>
 
