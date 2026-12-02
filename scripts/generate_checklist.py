@@ -19,12 +19,6 @@ priority_order = ["Essential", "Recommended", "Advanced"]
 # FAIR categories, in the order items should appear within a priority
 fair_order = ["Findable", "Accessible", "Interoperable", "Reusable", "Best practice"]
 
-priority_descriptions = {
-    "Essential": "These steps are the minimum needed to share your code properly.",
-    "Recommended": "These steps make your code easier to use, understand, and build on.",
-    "Advanced": "Most useful for larger projects, or code that others will actively contribute to or maintain.",
-}
-
 def sort_key(item: dict) -> tuple:
     """
     Build the sort key for one item:
@@ -64,7 +58,7 @@ def generate_item(item: dict) -> str:
         f"  </details>\n"
     )
 
-def generate_itemlist(items: list) -> str:
+def generate_itemlist(items: list, priority_descriptions: dict) -> str:
     """Sort items by priority and FAIR category, and render them.
     """
     sorted_items = sorted(items, key=sort_key)
@@ -119,7 +113,7 @@ def generate_markdown(json_path: Path, output_path: Path) -> None:
     md += f"---\n"
 
     # Items
-    md += generate_itemlist(data["items"])
+    md += generate_itemlist(data["items"], data.get("priorities", {}))
 
     # Sources in APA style (? i hope)
     md += "\n---\n\n## Sources\n\n"
